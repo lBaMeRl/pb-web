@@ -8,6 +8,9 @@ updates:
     cooldown:
       default-days: 7
     groups:
+      # These only work together, so a major update must raise them at once.
+      vite:
+        patterns: ["vite", "@vitejs/*", "@tailwindcss/vite", "tailwindcss"]
       small-updates:
         update-types: [minor, patch]
   - package-ecosystem: github-actions
